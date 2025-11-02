@@ -1,0 +1,57 @@
+{
+	// See https://go.microsoft.com/fwlink/?LinkId=733558
+	// for the documentation about the tasks.json format
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run tauri app",
+			"type": "shell",
+			"command": "${workspaceFolder}/run.sh",
+			"group": "build",
+			"presentation": {
+				"reveal": "always",
+				"panel": "new"
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "kill vite",
+			"type": "shell",
+			"command": "kill $(lsof -t -i:1420) || true",
+			"problemMatcher": [],
+			"args": []
+		},
+		{
+			// `dev` keeps running in the background
+			"label": "ui:dev",
+			"type": "shell",
+			"isBackground": true,
+			"command": "npm run dev",
+			"args": [],
+			"problemMatcher": [
+				{
+					"pattern": "$msCompile",
+					"background": {
+						"activeOnStart": true,
+						"beginsPattern": ".*",
+						"endsPattern": "VITE.*ready in.*"
+					}
+				}
+			],
+			"dependsOn": [
+				"kill vite"
+			]
+		},
+		{
+			"label": "ui:build",
+			"type": "shell",
+			// change this to your `beforeBuildCommand`:
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"problemMatcher": []
+		}
+	]
+}
