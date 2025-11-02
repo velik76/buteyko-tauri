@@ -4,15 +4,15 @@
   "version": "0.1.0",
   "identifier": "com.tauri-app-template.app",
   "build": {
-    "beforeDevCommand": "bun run dev",
+    "frontendDist": "../build",
     "devUrl": "http://localhost:1420",
-    "beforeBuildCommand": "bun run build",
-    "frontendDist": "../build"
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
   },
   "app": {
     "windows": [
       {
-        "title": "tauri-app-template",
+        "title": "Buteyko breathing technique",
         "width": 800,
         "height": 600
       }
