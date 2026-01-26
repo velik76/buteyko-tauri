@@ -30,7 +30,8 @@
 				]
 			},
 			// task for the `beforeBuildCommand` if used, must be configured in `.vscode/tasks.json`
-			"preLaunchTask": "ui:build"
-		}
+			"preLaunchTask": "ui:build",
+			"postDebugTask": "kill vite"
+		},
 	]
 }

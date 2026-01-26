@@ -9,7 +9,11 @@
     "skipLibCheck": true,
     "sourceMap": true,
     "strict": true,
-    "moduleResolution": "bundler"
+    "moduleResolution": "bundler",
+    // For next both ee:
+    // https://stackoverflow.com/questions/76042962/why-must-i-import-ts-files-as-js-files-in-this-case/76332913#76332913
+    "allowImportingTsExtensions": true,
+    "noEmit": true
   }
   // Path aliases are handled by https://kit.svelte.dev/docs/configuration#alias
   // except $lib which is handled by https://kit.svelte.dev/docs/configuration#files

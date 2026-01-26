@@ -12,14 +12,22 @@
 				"reveal": "always",
 				"panel": "new"
 			},
-			"problemMatcher": []
+			"icon": {
+				"id": "run-all",
+				"color": "terminal.ansiGreen"
+			},
+			"problemMatcher": [],
 		},
 		{
 			"label": "kill vite",
 			"type": "shell",
 			"command": "kill $(lsof -t -i:1420) || true",
 			"problemMatcher": [],
-			"args": []
+			"args": [],
+			"icon": {
+				"id": "trash",
+				"color": "terminal.ansiRed"
+			}
 		},
 		{
 			// `dev` keeps running in the background
@@ -52,6 +60,26 @@
 				"build"
 			],
 			"problemMatcher": []
-		}
+		},
+		{
+			"label": "Remove target dir",
+			"type": "shell",
+			"command": "rm",
+			"args": [
+				"-rf",
+				"${workspaceFolder}/src-tauri/target"
+			],
+			"presentation": {
+				"reveal": "always",
+				"group": "editor",
+				"panel": "new",
+				"close": true
+			},
+			"icon": {
+				"id": "clear-all",
+				"color": "terminal.ansiRed"
+			},
+			"problemMatcher": []
+		},
 	]
 }

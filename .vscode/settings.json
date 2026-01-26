@@ -3,6 +3,8 @@
     "editor.fontSize": 16,
     "editor.tabSize": 4,
     "editor.formatOnSave": true,
+    // https://stackoverflow.com/questions/69909997/how-can-i-remove-type-annotation-help-when-using-rust-analyzer
+    "editor.inlayHints.enabled": "offUnlessPressed",
     "prettier.printWidth": 120,
     "prettier.tabWidth": 4,
     "prettier.singleQuote": true,
@@ -12,7 +14,7 @@
         "src/**/*.css"
     ],
     "svelte.enable-ts-plugin": true,
-    "workbench.colorTheme": "Default Dark+",
+    "workbench.colorTheme": "Dark+",
     "[typescriptreact]": {
         "editor.defaultFormatter": "esbenp.prettier-vscode"
     },

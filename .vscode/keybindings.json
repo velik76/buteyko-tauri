@@ -1,0 +1,5 @@
+{
+    "key": "alt+shift+c",
+    "command": "workbench.action.tasks.runTask",
+    "args": "Remove target dir"
+}

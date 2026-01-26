@@ -1,8 +1,9 @@
 # Tauri + SvelteKit + Skeleton v4 Template
 
-A starter desktop app using Tauri 2, Svelte 5, Skeleton UI v4, Tailwind CSS, and Vite.
+Buteyko breathing gymnastic app written using Tauri 2, Svelte 5, Skeleton UI v4, Tailwind CSS, and Vite
 
-![App Screenshot](./screenshot.png)
+Based on https://github.com/FirowMD/tauri-app-template.git
+
 
 ## Stack
 - Tauri 2
@@ -10,24 +11,23 @@ A starter desktop app using Tauri 2, Svelte 5, Skeleton UI v4, Tailwind CSS, and
 - Skeleton v4 (`@skeletonlabs/skeleton` and `@skeletonlabs/skeleton-svelte`)
 - Tailwind CSS v4 (via `@tailwindcss/vite`)
 - Vite 6
-- Bun
 
 ## Getting Started
 
 Install dependencies:
 
 ```bash
-bun install
+npm install
 ```
 
 Run Tauri in dev:
 
 ```bash
-bun run tauri dev
+npm run tauri dev
 ```
 
 Build Tauri app:
 
 ```bash
-bun run tauri build
+npm run tauri build
 ```
